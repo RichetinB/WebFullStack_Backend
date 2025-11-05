@@ -1,0 +1,31 @@
+# WebFullStack Backend (Express)
+
+Simple, opinionated backend scaffold for a Web Full Stack project using Node.js + Express.
+Includes authentication-ready patterns, RESTful endpoints, MongoDB (Mongoose) integration, and basic project structure.
+
+## Features
+- Express server with routing and middleware
+- Mongoose for MongoDB models
+- JWT-based authentication (login/register)
+- Environment-based configuration
+- Simple error handling and request validation hooks
+- Ready-to-run npm scripts
+
+## Prerequisites
+- Node.js >= 14
+- npm or yarn
+- MongoDB instance (local or cloud)
+
+## Quickstart
+1. Clone the repository
+2. Create a `.env` file (see "Environment" below)
+3. Install dependencies:
+    - `npm install`
+4. Run in development:
+    - `npm run dev`
+5. Build & run production:
+    - `npm run build`
+    - `npm start`
+
+## Environment
+Create a `.env` file at project root:
